@@ -7,7 +7,7 @@ Lo que se midió en los diez anuncios aprobados de la última ronda. Vale para C
 |---|---|
 | Formato | 3:4, **1440×1920**, 30 fps |
 | Escala base del clip vertical 9:16 | 1,38 en CapCut (llena el 3:4 con margen para mover la cara) |
-| Duración | De 33 a 65 s; la última ronda, de 33 a 54 s |
+| Duración | De 33 a 70 s; la última ronda, de 33 a 54 s |
 | Recorte a 9:16 | Se conserva x 180–1260 |
 | Recorte a 1:1 | Se conserva y 240–1680 |
 | **Zona segura de los textos** | **x 270–1170, y 270–1650** (90 px adentro del recorte a los lados y 30 arriba y abajo) |

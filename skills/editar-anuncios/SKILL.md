@@ -5,7 +5,7 @@ description: Edita anuncios pagados (pauta de Meta, 3:4 que se recorta a 1:1 y 9
 
 # Editar anuncios
 
-Un anuncio de estos es una persona hablando a cámara, en 3:4, de 33 a 65 segundos, que termina en un botón. La edición tiene un solo trabajo: que el mensaje se entienda y se sienta hasta el botón. Nada de lo que se agregue puede competir con la cara ni con la voz.
+Un anuncio de estos es una persona hablando a cámara, en 3:4, de 33 a 70 segundos, que termina en un botón. La edición tiene un solo trabajo: que el mensaje se entienda y se sienta hasta el botón. Nada de lo que se agregue puede competir con la cara ni con la voz.
 
 Responde y escribe todo en español, también las descripciones de los comandos.
 
